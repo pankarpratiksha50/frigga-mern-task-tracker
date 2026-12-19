@@ -73,11 +73,9 @@ A full-stack task and issue management web application built with the MERN stack
    ```
 
 ## Screenshots / Demonstration
-Add your screenshots inside `screenshots/` and keep the paths matching:
-- `![DevTask UI](./screenshots/devtask-ui.png)`
-- `![Backend and Frontend Running](./screenshots/terminal-running.png)`
-- `![Code0 Extension Panel](./screenshots/code0-panel.png)`
-
+- ![Code0 Extension Panel](./screenshots/code0%20img.PNG)
+- ![DevTask Setup / Terminal](./screenshots/img%201.PNG)
+- ![DevTask UI Output](./screenshots/output%20img.PNG)
 ## AI Development Experience (Code0)
 
 Used the **Code0** extension in VS Code during the DevTask assessment to structure tasks, scaffold the MVC backend layout, and track implementation steps alongside manual verification.
